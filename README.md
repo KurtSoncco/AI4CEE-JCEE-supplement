@@ -21,6 +21,8 @@ assignments/                       Each assignment as a standalone file; S-numbe
   S7_CE175_Soil_Classification.pdf
 survey/
   CE120_survey_form.pdf            End-of-assignment student survey (five Likert items + written reflection)
+software/
+  bridge-shm-lab/                  Browser-based Bridge SHM Lab used in S6 (CE170A HW2), runnable offline
 CITATION.cff
 LICENSE
 ```
@@ -34,6 +36,10 @@ The supplemental document contains:
 | Fig. S1 | CE120 reflection survey as presented to students |
 | S8 | Coding of the written survey responses (Tables S2–S4, including all 52 de-identified responses) |
 | S9 | Lessons learned across cases |
+
+## Bridge SHM Lab (S6)
+
+Question 2 of the CE170A-2 assignment (S6) runs in a browser-based simulator built for the course. A frozen copy is in `software/bridge-shm-lab/`, with instructions for running it locally. The live version is at https://kurtsoncco.github.io/AI4CEE/courses/ce170a/hw2/app/. The reading links in S6 point to the course site and require a Berkeley login; full titles are listed in `software/bridge-shm-lab/README.md`.
 
 ## Levels of permitted GenAI use
 
@@ -61,7 +67,11 @@ GitHub's "Cite this repository" button also generates a citation from `CITATION.
 
 ## License
 
-Content is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), unless a file says otherwise. Third-party material reproduced in the assignments, such as code tables, figures or linked readings, remains under its original copyright and is credited where it appears.
+The assignments, survey form and supplemental document are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), with these exceptions:
+
+- **NAI / PAI / FAI icons.** The "AI assignment logos" in the assignments are adapted from "Logos for transparent use of artificial intelligence" by Martine Peters and are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), as noted on each assignment. Reuse of the icons must follow that license.
+- **Bridge SHM Lab code** (`software/bridge-shm-lab/`) is under the MIT License; the bundled Plotly.js keeps its own MIT license.
+- **Third-party material** reproduced or linked in the assignments, such as code tables, figures, videos or readings, remains under its original copyright and is credited where it appears.
 
 ## Contact
 
