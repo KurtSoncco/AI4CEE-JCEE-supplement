@@ -1,0 +1,68 @@
+cff-version: 1.2.0
+message: "If you use or adapt these materials, please cite both the article and this archive."
+type: dataset
+title: "GenAI-integrated assignments for undergraduate civil and environmental engineering: Supplemental materials"
+version: "1.0"
+date-released: "2026-12-14"
+license: CC-BY-4.0
+repository-code: "https://github.com/KurtSoncco/AI4CEE-JCEE-supplement"
+keywords:
+  - generative AI
+  - engineering education
+  - civil engineering
+  - assignment design
+  - assessment
+authors:
+  - family-names: Houng
+    given-names: Soung Eil
+    affiliation: "University of California, Berkeley"
+  - family-names: Soncco Sinchi
+    given-names: Kurt Walter
+    affiliation: "University of California, Berkeley"
+    email: kurtwal98@berkeley.edu
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: Ceferino
+    given-names: Luis
+    affiliation: "University of California, Berkeley"
+  - family-names: Hallal
+    given-names: Mohamad
+    affiliation: "University of California, Berkeley"
+  - family-names: Athanasopoulos-Zekkos
+    given-names: Adda
+    affiliation: "University of California, Berkeley"
+  - family-names: Delle Monache
+    given-names: Maria Laura
+    affiliation: "University of California, Berkeley"
+  - family-names: Gerlein-Safdi
+    given-names: Cynthia
+    affiliation: "University of California, Berkeley"
+  - family-names: Soga
+    given-names: Kenichi
+    affiliation: "University of California, Berkeley"
+  - family-names: Wang
+    given-names: Ziqi
+    affiliation: "University of California, Berkeley"
+preferred-citation:
+  type: article
+  title: "Rethinking Assignments in Civil & Environmental Engineering Education in the Age of Generative AI: Guidelines and Examples"
+  journal: "Journal of Civil Engineering Education"
+  year: 2026
+  authors:
+    - family-names: Houng
+      given-names: Soung Eil
+    - family-names: Soncco Sinchi
+      given-names: Kurt Walter
+    - family-names: Ceferino
+      given-names: Luis
+    - family-names: Hallal
+      given-names: Mohamad
+    - family-names: Athanasopoulos-Zekkos
+      given-names: Adda
+    - family-names: Delle Monache
+      given-names: Maria Laura
+    - family-names: Gerlein-Safdi
+      given-names: Cynthia
+    - family-names: Soga
+      given-names: Kenichi
+    - family-names: Wang
+      given-names: Ziqi

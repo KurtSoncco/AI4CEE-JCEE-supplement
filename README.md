@@ -1,0 +1,68 @@
+# GenAI-Integrated Assignments for Undergraduate Civil & Environmental Engineering
+
+Supplemental materials for:
+
+> Houng, S. E., K. W. Soncco Sinchi, L. Ceferino, M. Hallal, A. Athanasopoulos-Zekkos, M. L. Delle Monache, C. Gerlein-Safdi, K. Soga, and Z. Wang. "Rethinking Assignments in Civil & Environmental Engineering Education in the Age of Generative AI: Guidelines and Examples." *Journal of Civil Engineering Education* (under review).
+
+This archive contains seven assignments from six undergraduate courses at UC Berkeley. Each one was redesigned to use generative AI (GenAI) while keeping its original learning objectives. They were deployed in Spring and Fall 2026. Instructors may reuse and adapt them under the license below.
+
+## Contents
+
+```
+supplemental/
+  Supplemental_Material.pdf        Full supplemental document (S1–S9), identical to the ASCE Library version
+assignments/                       Each assignment as a standalone file; S-numbers match the supplement
+  S1_CE120_Structural_Engineering.pdf
+  S2_CE193_Probability_and_Risk_Analysis.pdf
+  S3_CE155_Transportation_Systems_Engineering.pdf
+  S4_CE103_Introductory_Hydrology_Coding_Lab.pdf
+  S5_CE170A-1_Disaster_Risk_and_Engineering_Philosophy.pdf
+  S6_CE170A-2_Bridge_Design.pdf
+  S7_CE175_Soil_Classification.pdf
+survey/
+  CE120_survey_form.pdf            End-of-assignment student survey (five Likert items + written reflection)
+CITATION.cff
+LICENSE
+```
+
+The supplemental document contains:
+
+| Section | Content |
+|---|---|
+| S1–S7 | Full text of the seven GenAI-integrated assignments |
+| Table S1 | Guidelines adopted in each assignment and where they appear |
+| Fig. S1 | CE120 reflection survey as presented to students |
+| S8 | Coding of the written survey responses (Tables S2–S4, including all 52 de-identified responses) |
+| S9 | Lessons learned across cases |
+
+## Levels of permitted GenAI use
+
+Each sub-question is labeled with the level of GenAI use it allows:
+
+| Label | Meaning |
+|---|---|
+| **NAI** | No AI: solve on your own (general concept questions only, where stated) |
+| **PAI** | Partial AI: GenAI allowed in a restricted role (e.g., tutor, or critiquing a provided GenAI solution) |
+| **FAI** | Full AI: GenAI use without restriction; students document and verify all output |
+
+Where a model is named, it is Gemini 3.0 Flash (as of May 2026), available free through the university account.
+
+## Student data
+
+The survey was de-identified under the UC Berkeley Office for Protection of Human Subjects "Not Human Subjects Research" pathway. The 52 written responses appear in Table S4 of the supplement. The individual Likert-scale responses are not included here; they are available from the corresponding author on request.
+
+## How to cite
+
+If you use or adapt these materials, please cite both the article and this archive:
+
+> Houng, S. E., et al. 2026. *GenAI-integrated assignments for undergraduate civil and environmental engineering: Supplemental materials* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+
+GitHub's "Cite this repository" button also generates a citation from `CITATION.cff`.
+
+## License
+
+Content is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), unless a file says otherwise. Third-party material reproduced in the assignments, such as code tables, figures or linked readings, remains under its original copyright and is credited where it appears.
+
+## Contact
+
+Kurt Walter Soncco Sinchi, Department of Civil and Environmental Engineering, UC Berkeley (kurtwal98@berkeley.edu)
