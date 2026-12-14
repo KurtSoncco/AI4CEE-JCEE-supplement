@@ -3,6 +3,7 @@ message: "If you use or adapt these materials, please cite both the article and 
 type: dataset
 title: "GenAI-integrated assignments for undergraduate civil and environmental engineering: Supplemental materials"
 version: "1.0"
+doi: "10.5281/zenodo.25215665"
 date-released: "2026-12-14"
 license: CC-BY-4.0
 repository-code: "https://github.com/KurtSoncco/AI4CEE-JCEE-supplement"

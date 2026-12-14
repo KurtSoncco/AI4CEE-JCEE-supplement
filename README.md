@@ -1,5 +1,7 @@
 # GenAI-Integrated Assignments for Undergraduate Civil & Environmental Engineering
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25215665.svg)](https://doi.org/10.5281/zenodo.25215665)
+
 Supplemental materials for:
 
 > Houng, S. E., K. W. Soncco Sinchi, L. Ceferino, M. Hallal, A. Athanasopoulos-Zekkos, M. L. Delle Monache, C. Gerlein-Safdi, K. Soga, and Z. Wang. "Rethinking Assignments in Civil & Environmental Engineering Education in the Age of Generative AI: Guidelines and Examples." *Journal of Civil Engineering Education* (under review).
@@ -61,7 +63,7 @@ The survey was de-identified under the UC Berkeley Office for Protection of Huma
 
 If you use or adapt these materials, please cite both the article and this archive:
 
-> Houng, S. E., et al. 2026. *GenAI-integrated assignments for undergraduate civil and environmental engineering: Supplemental materials* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Houng, S. E., et al. 2026. *GenAI-integrated assignments for undergraduate civil and environmental engineering: Supplemental materials* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25215665
 
 GitHub's "Cite this repository" button also generates a citation from `CITATION.cff`.
 
