@@ -23,6 +23,8 @@ assignments/                       Each assignment as a standalone file; S-numbe
   S7_CE175_Soil_Classification.pdf
 survey/
   CE120_survey_form.pdf            End-of-assignment student survey (five Likert items + written reflection)
+figures/
+  roof_framing_plan.{pdf,svg,png}  Roof framing plan used in S1 (CE120), with the script that draws it
 software/
   bridge-shm-lab/                  Browser-based Bridge SHM Lab used in S6 (CE170A HW2), runnable offline
 CITATION.cff
@@ -67,7 +69,12 @@ If you use or adapt these materials, please cite both the article and this archi
 
 GitHub's "Cite this repository" button also generates a citation from `CITATION.cff`.
 
+## Acknowledgments
+
+We thank Professor Matthew DeJong (UC Berkeley) for his support of the CE120 Structural Engineering assignment (S1). The CE193 assignment (S2) is adapted from the CE193 lecture notes prepared by Professor Armen Der Kiureghian. We also thank Professor Michael Cassidy for reviewing the CE155 Transportation Systems Engineering assignment (S3) and for permission to share it.
+
 ## License
+
 
 The assignments, survey form and supplemental document are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), with these exceptions:
 
