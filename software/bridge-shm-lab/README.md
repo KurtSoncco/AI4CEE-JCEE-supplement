@@ -1,6 +1,6 @@
-# Bridge SHM Lab (CE170A Homework 2, Section S6)
+# Bridge SHM Lab (CE170A Quiz 1, Section S6)
 
-This is the browser-based simulator that students use in Question 2 of the CE170A-2 assignment (Section S6 of the supplement). The folder is a frozen snapshot of the version deployed in Fall 2026, so the assignment can still be reproduced if the live site changes.
+This is the browser-based simulator that students use in Question 2 of the CE170A Quiz 1 (Section S6 of the supplement). The folder is a frozen snapshot of the version deployed in Fall 2026, so the assignment can still be reproduced if the live site changes.
 
 - **Live version:** https://kurtsoncco.github.io/AI4CEE/courses/ce170a/hw2/app/
 - **Development repository:** https://github.com/KurtSoncco/AI4CEE
@@ -48,7 +48,6 @@ These are listed in the assignment. Students accessed them through the course si
 
 1. National Transportation Safety Board, *Collapse of I-35W Highway Bridge, Minneapolis, Minnesota, August 1, 2007* (Highway Accident Report), pp. 1–21.
 2. R. Ballarini and T. Okazaki, "The Infamous Gusset Plates."
-3. Modares and Waksmanski, "Overview of Structural Health Monitoring for Steel Bridges."
 
 ## License
 

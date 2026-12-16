@@ -26,7 +26,7 @@ survey/
 figures/
   roof_framing_plan.{pdf,svg,png}  Roof framing plan used in S1 (CE120), with the script that draws it
 software/
-  bridge-shm-lab/                  Browser-based Bridge SHM Lab used in S6 (CE170A HW2), runnable offline
+  bridge-shm-lab/                  Browser-based Bridge SHM Lab used in S6 (CE170A Quiz 1), runnable offline
 CITATION.cff
 LICENSE
 ```
@@ -43,7 +43,14 @@ The supplemental document contains:
 
 ## Bridge SHM Lab (S6)
 
-Question 2 of the CE170A-2 assignment (S6) runs in a browser-based simulator built for the course. A frozen copy is in `software/bridge-shm-lab/`, with instructions for running it locally. The live version is at https://kurtsoncco.github.io/AI4CEE/courses/ce170a/hw2/app/. The reading links in S6 point to the course site and require a Berkeley login; full titles are listed in `software/bridge-shm-lab/README.md`.
+Question 2 of the CE170A Quiz 1 (S6) runs in a browser-based simulator built for the course. A frozen copy is in `software/bridge-shm-lab/`, with instructions for running it locally. The live version is at https://kurtsoncco.github.io/AI4CEE/courses/ce170a/hw2/app/. Full titles of the S6 readings are listed in `software/bridge-shm-lab/README.md`.
+
+## Readings for S5
+
+Question 2 of the CE170A Assignment 1 (S5) asks students to read two papers, which are not redistributed here:
+
+- Moehle, J., and G. G. Deierlein. 2004. "A framework methodology for performance-based earthquake engineering." *Proc., 13th World Conference on Earthquake Engineering*, Paper No. 679. Vancouver, Canada.
+- Hollnagel, E., and Y. Fujita. 2013. "The Fukushima disaster: Systemic failures as the lack of resilience." *Nuclear Engineering and Technology* 45 (1): 13–20. https://doi.org/10.5516/NET.03.2011.078
 
 ## Levels of permitted GenAI use
 
@@ -71,7 +78,7 @@ GitHub's "Cite this repository" button also generates a citation from `CITATION.
 
 ## Acknowledgments
 
-We thank Professor Matthew DeJong (UC Berkeley) for his support of the CE120 Structural Engineering assignment (S1). The CE193 assignment (S2) is adapted from the CE193 lecture notes prepared by Professor Armen Der Kiureghian. We also thank Professor Michael Cassidy for reviewing the CE155 Transportation Systems Engineering assignment (S3) and for permission to share it.
+We thank Professor Matthew DeJong (UC Berkeley) for his support of the CE120 Structural Engineering assignment (S1). The CE193 assignment (S2) is adapted from the CE193 lecture notes prepared by Professor Armen Der Kiureghian. We thank Sunghyun Kim and Paola Lorusso (UC Berkeley) for their help in creating the CE170A assignments (S5 and S6). We also thank Professor Michael Cassidy for reviewing the CE155 Transportation Systems Engineering assignment (S3) and for permission to share it.
 
 ## License
 
