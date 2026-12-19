@@ -1,6 +1,6 @@
 # GenAI-Integrated Assignments for Undergraduate Civil & Environmental Engineering
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309903.svg)](https://doi.org/10.5281/zenodo.25309903)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25429765.svg)](https://doi.org/10.5281/zenodo.25429765)
 
 Supplemental materials for:
 
@@ -71,7 +71,7 @@ The survey was de-identified under the UC Berkeley Office for Protection of Huma
 
 If you use or adapt these materials, please cite both the article and this archive:
 
-> Houng, S. E., et al. 2026. *GenAI-integrated assignments for undergraduate civil and environmental engineering: Supplemental materials* (Version 1.3). Zenodo. https://doi.org/10.5281/zenodo.25309903
+> Houng, S. E., et al. 2026. *GenAI-integrated assignments for undergraduate civil and environmental engineering: Supplemental materials* (Version 1.3). Zenodo. https://doi.org/10.5281/zenodo.25429765
 
 GitHub's "Cite this repository" button also generates a citation from `CITATION.cff`.
 
