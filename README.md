@@ -36,9 +36,8 @@ The supplemental document contains:
 | Section | Content |
 |---|---|
 | S1–S7 | Full text of the seven GenAI-integrated assignments |
-| Table S1 | Guidelines adopted in each assignment and where they appear |
 | Fig. S1 | CE120 reflection survey as presented to students |
-| S8 | Coding of the written survey responses (Tables S2–S4, including all 52 de-identified responses) |
+| S8 | Coding of the written survey responses (Tables S1–S3, including all 52 de-identified responses) |
 | S9 | Lessons learned across cases |
 
 ## Bridge SHM Lab (S6)
@@ -66,13 +65,13 @@ Where a model is named, it is Gemini 3.0 Flash (as of May 2026), available free 
 
 ## Student data
 
-The survey was de-identified under the UC Berkeley Office for Protection of Human Subjects "Not Human Subjects Research" pathway. The 52 written responses appear in Table S4 of the supplement. The individual Likert-scale responses are not included here; they are available from the corresponding author on request.
+The survey was de-identified under the UC Berkeley Office for Protection of Human Subjects "Not Human Subjects Research" pathway. The 52 written responses appear in Table S3 of the supplement. The individual Likert-scale responses are not included here; they are available from the corresponding author on request.
 
 ## How to cite
 
 If you use or adapt these materials, please cite both the article and this archive:
 
-> Houng, S. E., et al. 2026. *GenAI-integrated assignments for undergraduate civil and environmental engineering: Supplemental materials* (Version 1.2). Zenodo. https://doi.org/10.5281/zenodo.25309903
+> Houng, S. E., et al. 2026. *GenAI-integrated assignments for undergraduate civil and environmental engineering: Supplemental materials* (Version 1.3). Zenodo. https://doi.org/10.5281/zenodo.25309903
 
 GitHub's "Cite this repository" button also generates a citation from `CITATION.cff`.
 
